@@ -1,0 +1,158 @@
+/* GLOBAL STYLES - Fixes the dark background issue */
+body {
+  background-color: #f4f7f9; /* Light, clean background */
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #2d3748; /* Dark grey text for readability */
+}
+
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+/* TABLE CONTAINER - This creates the "Professional" white card look */
+.container {
+  max-width: 1200px;
+  margin: 0 auto 50px auto; /* Removed top margin to sit nicely under Info component */
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* HEADING - Visible and "Fun" with the accent line */
+h2 {
+  text-align: center;
+  color: #1a365d; /* Dark Navy */
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 5px;
+  background: #004b87; /* Matches table header */
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+/* THE TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #ffffff;
+  border-radius: 10px 10px 0 0;
+  overflow: hidden;
+}
+
+/* HEADER - "Professional" Royal Blue */
+thead tr {
+  background-color: #004b87;
+  color: #ffffff;
+}
+
+/* SHARED CELL STYLING - Aligns titles perfectly over text */
+th, td {
+  padding: 18px 20px;
+  text-align: center; /* Set to 'left' if you prefer left-aligned alignment */
+  vertical-align: middle;
+}
+
+th {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* BODY CELLS */
+td {
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+/* Highlight the Team Name column specifically */
+td:nth-child(3) {
+  font-weight: 700;
+  color: #004b87;
+}
+
+/* Zebra Stripes */
+tbody tr:nth-of-type(even) {
+  background-color: #f8fafc;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #edf2f7;
+  transition: 0.2s ease;
+  cursor: default;
+}
+
+/* Layout helpers for the Vite template */
+#center {
+  display: flex;
+  flex-direction: column;
+  place-content: center;
+  place-items: center;
+  flex-grow: 1;
+}
+
+/* Styling for the Info component */
+.info-section {
+  text-align: center;
+  max-width: 1000px;
+  margin: 40px auto 20px auto; 
+  padding: 0 20px;
+}
+
+.info-title {
+  color: #1a365d;
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  letter-spacing: -1.5px;
+}
+
+.info-subtitle {
+  color: #4a5568;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+  
+  th, td {
+    padding: 10px 5px;
+    font-size: 0.8rem;
+  }
+}
